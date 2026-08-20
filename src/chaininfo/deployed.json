@@ -1,0 +1,17 @@
+{
+  "56": {
+    "pi": "",
+    "tool": "",
+    "usdt": ""
+  },
+  "97": {
+    "pi": "0x526Ac888b88334427e3Fdb68F698a2B5E0062F2a",
+    "tool": "0xda25dCb62f5Ac94107B2BE383161de77eBEDe004",
+    "usdt": "0x3916354f3d8A93A457Ac9aF7B2C367E839D36615"
+  },
+  "31337": {
+    "pi": "0xf50b99F4Cc092bE9Ba281788d332b480013E4CEE",
+    "tool": "0x0f6ADeBC456e2c9389416eA5dc8B3E25eE2dB728",
+    "usdt": ""
+  }
+}
